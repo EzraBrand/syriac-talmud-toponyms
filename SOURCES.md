@@ -2,7 +2,7 @@
 
 Status: **have** = data on disk in `sources/`; **checked** = link and content
 checked, not downloaded; **missing** = not found or not in reach.
-Checked 21-Nov-2026.
+Checked 21-Nov-2026. The `talmud-names-discovery` folder below was deleted by the owner on 29-Nov-2026 (the paths show where the files were).
 
 ## Syriac data
 
@@ -22,9 +22,9 @@ Checked 21-Nov-2026.
 
 | Source | Path | Notes |
 |---|---|---|
-| talmud-nlp-indexer toponym gazetteer (662 entries, English) | `C:\Users\ezrab\Ezra Brandt\Claude\talmud-names-discovery\data\talmud_toponyms_gazetteer.txt` | English forms of the William Davidson (Steinsaltz) translation. |
-| Alma place map (373 places with coordinates; only 31 east of 40° E) | `C:\Users\ezrab\Ezra Brandt\Claude\talmud-names-discovery\alma\alma_places.csv` | So most Babylonian toponyms have **no** coordinates in the owner's lists. |
-| Sefaria William Davidson English + Aramaic | `C:\Users\ezrab\Ezra Brandt\Claude\talmud-names-discovery\sefaria\` | Used to get the Aramaic spelling of each English toponym. |
+| talmud-nlp-indexer toponym gazetteer (662 entries, English) | `C:\Users\ezrab\Ezra Brandt\Claude\judaica\talmud-names-discovery\data\talmud_toponyms_gazetteer.txt` | English forms of the William Davidson (Steinsaltz) translation. |
+| Alma place map (373 places with coordinates; only 31 east of 40° E) | `C:\Users\ezrab\Ezra Brandt\Claude\judaica\talmud-names-discovery\alma\alma_places.csv` | So most Babylonian toponyms have **no** coordinates in the owner's lists. |
+| Sefaria William Davidson English + Aramaic | `C:\Users\ezrab\Ezra Brandt\Claude\judaica\talmud-names-discovery\sefaria\` | Used to get the Aramaic spelling of each English toponym. |
 
 ## Reference works (to cite and check against)
 
